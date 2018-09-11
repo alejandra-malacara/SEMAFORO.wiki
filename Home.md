@@ -1,0 +1,1 @@
+Welcome to the SEMAFORO wiki!esto es una prueba 
